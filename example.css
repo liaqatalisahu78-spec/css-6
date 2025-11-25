@@ -1,0 +1,35 @@
+body{ background-color: rgb(224, 193, 166)}
+table{
+    border-color: rgb(20, 150, 20);
+    border-collapse: collapse;
+    margin: auto;
+    
+
+}
+th{
+    background-color: green;
+    text-align: center;
+    width: 150px;
+    padding: 10px;
+    border: 1px solid green;
+}
+h1{
+    color:rgb(156, 156, 156);
+    text-align: center;
+    
+}
+p{
+    color: rgb(133, 34, 133);
+    text-align: center;
+    
+
+}
+td{
+    text-align: center;
+    padding: 10px;
+    border: 1px solid green;
+}
+.one{
+    color: rgb(17, 124, 17);
+    
+}
